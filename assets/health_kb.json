@@ -1,0 +1,1418 @@
+[
+  {
+    "id": "mental_depression_mild",
+    "category": "mental_health",
+    "name": "Low mood, mild depression",
+    "symptoms_examples": [
+      "Feeling sad",
+      "Low motivation",
+      "Mild loss of interest",
+      "Feeling tired easily"
+    ],
+    "description": "These symptoms may relate to mild depression. People often feel down or less motivated for several days or weeks.",
+    "when_to_seek_help": "Talk to a counselor if symptoms persist for more than 2 weeks.",
+    "recommended_professional": "counselor_or_psychologist",
+    "severity_level": "mild"
+  },
+  {
+    "id": "mental_depression_moderate",
+    "category": "mental_health",
+    "name": "Moderate depression",
+    "symptoms_examples": [
+      "Persistent sadness",
+      "Loss of interest",
+      "Sleep problems",
+      "Difficulty concentrating"
+    ],
+    "description": "These symptoms may relate to moderate depression, lasting more than two weeks.",
+    "when_to_seek_help": "Seek a mental health professional for proper assessment.",
+    "recommended_professional": "counselor_or_psychologist",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "mental_depression_severe",
+    "category": "mental_health",
+    "name": "Severe depression",
+    "symptoms_examples": [
+      "Extreme sadness",
+      "No interest in activities",
+      "Social withdrawal",
+      "Feeling hopeless"
+    ],
+    "description": "Severe depression causes intense emotional suffering and significant impairment.",
+    "when_to_seek_help": "Urgently seek a psychologist or psychiatrist if symptoms significantly impair daily function.",
+    "recommended_professional": "psychiatrist",
+    "severity_level": "high"
+  },
+  {
+    "id": "mental_anxiety_general",
+    "category": "mental_health",
+    "name": "Generalized anxiety",
+    "symptoms_examples": [
+      "Constant worry",
+      "Feeling tense",
+      "Irritability",
+      "Racing thoughts"
+    ],
+    "description": "Persistent and excessive worry about various things.",
+    "when_to_seek_help": "See a mental health professional if worry interferes with daily life.",
+    "recommended_professional": "counselor_or_psychologist",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "mental_anxiety_social",
+    "category": "mental_health",
+    "name": "Social anxiety",
+    "symptoms_examples": [
+      "Fear of social situations",
+      "Avoiding people",
+      "Fear of judgment",
+      "Blushing or sweating in public"
+    ],
+    "description": "Strong fear or anxiety in social situations.",
+    "when_to_seek_help": "See a counselor if fear affects academic or work performance.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "mental_panic_attack",
+    "category": "mental_health",
+    "name": "Panic attack",
+    "symptoms_examples": [
+      "Sudden intense fear",
+      "Shortness of breath",
+      "Racing heart",
+      "Chest tightness"
+    ],
+    "description": "A sudden wave of intense fear that peaks within minutes.",
+    "when_to_seek_help": "See a doctor if attacks repeat or cause avoidance behaviors.",
+    "recommended_professional": "doctor_and_counselor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "mental_stress_burnout",
+    "category": "mental_health",
+    "name": "Stress and burnout",
+    "symptoms_examples": [
+      "Feeling overwhelmed",
+      "Irritability",
+      "Loss of motivation",
+      "Fatigue"
+    ],
+    "description": "High and prolonged stress can lead to emotional and physical exhaustion.",
+    "when_to_seek_help": "See a counselor if stress lasts several weeks.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "mental_ocd",
+    "category": "mental_health",
+    "name": "Obsessive-compulsive tendencies",
+    "symptoms_examples": [
+      "Repetitive behaviors",
+      "Intrusive thoughts",
+      "Compulsions",
+      "Needing things to be perfect"
+    ],
+    "description": "Involves unwanted intrusive thoughts and repetitive actions.",
+    "when_to_seek_help": "Seek a psychologist if compulsions interfere with daily activities.",
+    "recommended_professional": "psychologist",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "mental_ptsd",
+    "category": "mental_health",
+    "name": "Post-traumatic stress reactions",
+    "symptoms_examples": [
+      "Flashbacks",
+      "Nightmares",
+      "Avoiding reminders of trauma",
+      "Feeling on edge"
+    ],
+    "description": "May occur after experiencing or witnessing traumatic events.",
+    "when_to_seek_help": "If trauma-related symptoms last more than a month, seek a psychologist.",
+    "recommended_professional": "psychologist_or_psychiatrist",
+    "severity_level": "moderate_to_high"
+  },
+  {
+    "id": "mental_bipolar",
+    "category": "mental_health",
+    "name": "Mood swings, possible bipolar tendencies",
+    "symptoms_examples": [
+      "Extreme highs and lows",
+      "Risky behavior during highs",
+      "Low energy during lows",
+      "Rapid mood changes"
+    ],
+    "description": "Bipolar patterns include episodes of high energy and depressive phases.",
+    "when_to_seek_help": "Seek a psychiatrist for proper evaluation.",
+    "recommended_professional": "psychiatrist",
+    "severity_level": "high"
+  },
+  {
+    "id": "mental_insomnia",
+    "category": "mental_health",
+    "name": "Insomnia or sleep problems",
+    "symptoms_examples": [
+      "Difficulty sleeping",
+      "Waking up frequently",
+      "Poor sleep quality",
+      "Daytime tiredness"
+    ],
+    "description": "Sleep disturbances linked to anxiety, stress, depression, or lifestyle.",
+    "when_to_seek_help": "If sleep issues persist for weeks, consult a doctor.",
+    "recommended_professional": "doctor_or_counselor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "mental_self_harm_emergency",
+    "category": "mental_health_emergency",
+    "name": "Self-harm or suicidal thoughts",
+    "symptoms_examples": [
+      "Wanting to end life",
+      "Feeling like a burden",
+      "Planning self-harm",
+      "Complete hopelessness"
+    ],
+    "description": "This is a mental health emergency requiring immediate support.",
+    "when_to_seek_help": "Call emergency services or crisis hotline immediately.",
+    "recommended_professional": "emergency_services",
+    "severity_level": "critical"
+  },
+    {
+    "id": "physical_headache_tension",
+    "category": "physical_health",
+    "name": "Tension headache",
+    "symptoms_examples": [
+      "Dull headache",
+      "Pressure around forehead",
+      "Stress-related pain"
+    ],
+    "description": "Often caused by stress, dehydration, or posture.",
+    "when_to_seek_help": "See a doctor if headaches are severe or frequent.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "physical_migraine",
+    "category": "physical_health",
+    "name": "Migraine",
+    "symptoms_examples": [
+      "Throbbing headache",
+      "Light sensitivity",
+      "Nausea"
+    ],
+    "description": "A strong headache often affecting one side of the head.",
+    "when_to_seek_help": "Consult a doctor if migraines occur often.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "physical_fever_flu",
+    "category": "physical_health",
+    "name": "Flu or viral infection",
+    "symptoms_examples": [
+      "Fever",
+      "Body aches",
+      "Cough",
+      "Fatigue"
+    ],
+    "description": "Common viral illness causing fever and body aches.",
+    "when_to_seek_help": "See a doctor if fever lasts more than 3–5 days.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "physical_cold",
+    "category": "physical_health",
+    "name": "Common cold",
+    "symptoms_examples": [
+      "Sneezing",
+      "Runny nose",
+      "Sore throat"
+    ],
+    "description": "A mild viral respiratory infection.",
+    "when_to_seek_help": "See a doctor if symptoms worsen after a week.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "physical_asthma_attack",
+    "category": "physical_health",
+    "name": "Asthma-like symptoms",
+    "symptoms_examples": [
+      "Wheezing",
+      "Shortness of breath",
+      "Chest tightness"
+    ],
+    "description": "May relate to asthma, especially if triggered by allergens.",
+    "when_to_seek_help": "Seek medical care if breathing difficulty increases.",
+    "recommended_professional": "doctor",
+    "severity_level": "high"
+  },
+  {
+    "id": "physical_chest_pain",
+    "category": "physical_health",
+    "name": "Chest pain (potentially serious)",
+    "symptoms_examples": [
+      "Chest pressure",
+      "Pain spreading to arm or jaw",
+      "Breathlessness"
+    ],
+    "description": "Chest pain may indicate heart or lung problems.",
+    "when_to_seek_help": "Seek emergency care for severe chest pain.",
+    "recommended_professional": "emergency_or_doctor",
+    "severity_level": "critical"
+  },
+  {
+    "id": "physical_abdominal_pain",
+    "category": "physical_health",
+    "name": "Stomach or abdominal discomfort",
+    "symptoms_examples": [
+      "Cramping",
+      "Bloating",
+      "Nausea",
+      "Digestive discomfort"
+    ],
+    "description": "Often related to indigestion or mild infection.",
+    "when_to_seek_help": "If pain is severe or persistent, see a doctor.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "physical_diarrhea",
+    "category": "physical_health",
+    "name": "Diarrhea or stomach infection",
+    "symptoms_examples": [
+      "Loose stool",
+      "Dehydration",
+      "Cramps"
+    ],
+    "description": "Usually caused by infection or contaminated food.",
+    "when_to_seek_help": "Seek medical help if dehydration or blood appears.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "physical_constipation",
+    "category": "physical_health",
+    "name": "Constipation",
+    "symptoms_examples": [
+      "Difficulty passing stool",
+      "Hard stool",
+      "Abdominal discomfort"
+    ],
+    "description": "Commonly caused by diet, dehydration, or inactivity.",
+    "when_to_seek_help": "See a doctor if severe or lasting more than 1–2 weeks.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "physical_food_poisoning",
+    "category": "physical_health",
+    "name": "Food poisoning",
+    "symptoms_examples": [
+      "Vomiting",
+      "Diarrhea",
+      "Fever",
+      "Stomach pain"
+    ],
+    "description": "Often caused by contaminated food or water.",
+    "when_to_seek_help": "Seek immediate care if unable to keep fluids down.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+    {
+    "id": "physical_allergy",
+    "category": "physical_health",
+    "name": "Allergic reaction (mild)",
+    "symptoms_examples": [
+      "Sneezing",
+      "Itchy eyes",
+      "Skin rash"
+    ],
+    "description": "Mild allergic reactions are common and usually not dangerous.",
+    "when_to_seek_help": "See a doctor if swelling or breathing difficulty occurs.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "physical_severe_allergy",
+    "category": "physical_health_emergency",
+    "name": "Severe allergic reaction (anaphylaxis)",
+    "symptoms_examples": [
+      "Swelling of face",
+      "Trouble breathing",
+      "Rapid heartbeat"
+    ],
+    "description": "A life-threatening allergic reaction.",
+    "when_to_seek_help": "Seek emergency services immediately.",
+    "recommended_professional": "emergency_services",
+    "severity_level": "critical"
+  },
+  {
+    "id": "physical_skin_rash",
+    "category": "physical_health",
+    "name": "Skin rash or irritation",
+    "symptoms_examples": [
+      "Redness",
+      "Itching",
+      "Small bumps"
+    ],
+    "description": "Often due to allergy, irritation, or infection.",
+    "when_to_seek_help": "See a doctor if rash spreads or is painful.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "physical_back_pain",
+    "category": "physical_health",
+    "name": "Back pain (posture or strain)",
+    "symptoms_examples": [
+      "Lower back pain",
+      "Muscle stiffness",
+      "Pain after lifting"
+    ],
+    "description": "Often caused by poor posture or muscle strain.",
+    "when_to_seek_help": "See a doctor if pain lasts more than 2 weeks.",
+    "recommended_professional": "doctor_or_physiotherapist",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "physical_joint_pain",
+    "category": "physical_health",
+    "name": "Joint pain or inflammation",
+    "symptoms_examples": [
+      "Swelling",
+      "Pain during movement",
+      "Stiffness"
+    ],
+    "description": "May relate to strain, arthritis, or inflammation.",
+    "when_to_seek_help": "Seek a doctor if swelling or redness increases.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "physical_dehydration",
+    "category": "physical_health",
+    "name": "Dehydration",
+    "symptoms_examples": [
+      "Dry mouth",
+      "Dizziness",
+      "Dark urine",
+      "Fatigue"
+    ],
+    "description": "Occurs when the body loses more fluids than it receives.",
+    "when_to_seek_help": "Seek medical care if unable to drink or symptoms worsen.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+    {
+    "id": "lifestyle_poor_diet",
+    "category": "lifestyle",
+    "name": "Poor nutrition",
+    "symptoms_examples": [
+      "Low energy",
+      "Feeling weak",
+      "Unhealthy eating habits"
+    ],
+    "description": "Lack of balanced nutrition may cause tiredness or weakness.",
+    "when_to_seek_help": "See a doctor if fatigue persists despite proper eating.",
+    "recommended_professional": "nutritionist_or_doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "lifestyle_low_exercise",
+    "category": "lifestyle",
+    "name": "Lack of physical activity",
+    "symptoms_examples": [
+      "Low stamina",
+      "Feeling sluggish",
+      "Weight gain"
+    ],
+    "description": "Sedentary lifestyle may reduce energy levels.",
+    "when_to_seek_help": "Get medical advice if fatigue does not improve with activity.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "lifestyle_heat_exhaustion",
+    "category": "physical_health",
+    "name": "Heat exhaustion",
+    "symptoms_examples": [
+      "Feeling overheated",
+      "Heavy sweating",
+      "Dizziness"
+    ],
+    "description": "Occurs due to prolonged heat exposure.",
+    "when_to_seek_help": "Seek immediate medical help if fainting or vomiting occurs.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "lifestyle_anemia",
+    "category": "physical_health",
+    "name": "Anemia (low iron)",
+    "symptoms_examples": [
+      "Fatigue",
+      "Pale skin",
+      "Shortness of breath",
+      "Weakness"
+    ],
+    "description": "Condition where blood lacks enough healthy red blood cells.",
+    "when_to_seek_help": "See a doctor for a blood test.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "mental_adhd",
+    "category": "mental_health",
+    "name": "Attention difficulties (possible ADHD symptoms)",
+    "symptoms_examples": [
+      "Trouble focusing",
+      "Easily distracted",
+      "Difficulty organizing tasks",
+      "Restlessness"
+    ],
+    "description": "ADHD-like symptoms include difficulty paying attention, hyperactivity, or impulsiveness.",
+    "when_to_seek_help": "Consult a psychologist if symptoms affect studies or daily functioning.",
+    "recommended_professional": "psychologist_or_psychiatrist",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "mental_phobia_specific",
+    "category": "mental_health",
+    "name": "Specific phobia",
+    "symptoms_examples": [
+      "Irrational fear of specific objects",
+      "Avoidance behavior",
+      "Sweating or trembling",
+      "Intense anxiety"
+    ],
+    "description": "Extreme fear toward specific things such as heights, insects, or flying.",
+    "when_to_seek_help": "Seek counseling if fear interferes with daily life.",
+    "recommended_professional": "counselor_or_psychologist",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "physical_hypertension",
+    "category": "physical_health",
+    "name": "High blood pressure (hypertension)",
+    "symptoms_examples": [
+      "Headache",
+      "Shortness of breath",
+      "Dizziness",
+      "Often no symptoms"
+    ],
+    "description": "High blood pressure may damage heart and blood vessels over time.",
+    "when_to_seek_help": "See a doctor for a checkup and lifestyle advice.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "physical_diabetes_warning",
+    "category": "physical_health",
+    "name": "Possible early diabetes symptoms",
+    "symptoms_examples": [
+      "Frequent urination",
+      "Increased thirst",
+      "Fatigue",
+      "Unexplained weight loss"
+    ],
+    "description": "These signs may indicate blood sugar irregularities.",
+    "when_to_seek_help": "Consult a doctor for blood glucose testing.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "physical_thyroid_issue",
+    "category": "physical_health",
+    "name": "Possible thyroid imbalance",
+    "symptoms_examples": [
+      "Fatigue",
+      "Hair loss",
+      "Weight changes",
+      "Feeling too hot or too cold"
+    ],
+    "description": "Thyroid hormone imbalance can affect metabolism and energy.",
+    "when_to_seek_help": "Seek medical testing if symptoms persist.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "physical_urinary_infection",
+    "category": "physical_health",
+    "name": "Urinary tract infection (UTI)",
+    "symptoms_examples": [
+      "Burning during urination",
+      "Frequent urges to urinate",
+      "Lower abdominal pain",
+      "Cloudy urine"
+    ],
+    "description": "UTIs are common infections in the urinary system.",
+    "when_to_seek_help": "See a doctor if symptoms worsen or include fever.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "lifestyle_smoking_effects",
+    "category": "lifestyle",
+    "name": "Effects of smoking",
+    "symptoms_examples": [
+      "Shortness of breath",
+      "Reduced stamina",
+      "Cough",
+      "Irritated throat"
+    ],
+    "description": "Smoking increases risks of lung and heart diseases.",
+    "when_to_seek_help": "Seek medical guidance if experiencing breathing difficulties.",
+    "recommended_professional": "doctor_or_counselor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "lifestyle_obesity",
+    "category": "lifestyle",
+    "name": "Overweight or obesity",
+    "symptoms_examples": [
+      "Low stamina",
+      "Joint discomfort",
+      "Breathlessness",
+      "Weight-related fatigue"
+    ],
+    "description": "Excess weight increases risk of multiple health problems.",
+    "when_to_seek_help": "Consult a nutritionist if weight affects mobility or energy.",
+    "recommended_professional": "nutritionist_or_doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "mental_grief_reaction",
+    "category": "mental_health",
+    "name": "Grief or loss reaction",
+    "symptoms_examples": [
+      "Deep sadness after loss",
+      "Crying frequently",
+      "Difficulty accepting loss",
+      "Loss of appetite"
+    ],
+    "description": "Common emotional response after losing someone or something important.",
+    "when_to_seek_help": "Seek a counselor if grief affects daily life for more than a month.",
+    "recommended_professional": "counselor_or_psychologist",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "mental_burnout_academic",
+    "category": "mental_health",
+    "name": "Academic burnout",
+    "symptoms_examples": [
+      "Exhaustion due to study pressure",
+      "Difficulty focusing",
+      "Feeling unproductive",
+      "Irritability during assignments"
+    ],
+    "description": "Burnout caused specifically by academic workload or exam pressure.",
+    "when_to_seek_help": "Talk to a counselor if symptoms persist across semesters.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "mental_physical_anxiety",
+    "category": "mental_health",
+    "name": "Physical expression of anxiety",
+    "symptoms_examples": [
+      "Shaking hands",
+      "Sweating",
+      "Stomach tightness",
+      "Rapid breathing"
+    ],
+    "description": "Some people experience anxiety mainly through physical symptoms.",
+    "when_to_seek_help": "Seek a psychologist if symptoms appear daily.",
+    "recommended_professional": "psychologist",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "physical_sinusitis",
+    "category": "physical_health",
+    "name": "Sinusitis or sinus infection",
+    "symptoms_examples": [
+      "Facial pressure",
+      "Blocked nose",
+      "Headache around eyes",
+      "Thick nasal mucus"
+    ],
+    "description": "Inflammation of the sinuses often caused by infection or allergy.",
+    "when_to_seek_help": "See a doctor if symptoms last more than 10 days.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "physical_ear_infection",
+    "category": "physical_health",
+    "name": "Ear infection",
+    "symptoms_examples": [
+      "Ear pain",
+      "Hearing difficulty",
+      "Fluid discharge",
+      "Fever"
+    ],
+    "description": "Infection causing inflammation inside the ear.",
+    "when_to_seek_help": "Seek a doctor if pain is severe or accompanied by high fever.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "physical_hives",
+    "category": "physical_health",
+    "name": "Hives (urticaria)",
+    "symptoms_examples": [
+      "Raised red welts",
+      "Itchy patches",
+      "Sudden skin swelling",
+      "Burning sensation"
+    ],
+    "description": "A skin reaction often caused by allergies, stress, or infection.",
+    "when_to_seek_help": "See a doctor if hives last longer than 2–3 days.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "physical_anemia_b12",
+    "category": "physical_health",
+    "name": "Vitamin B12 deficiency",
+    "symptoms_examples": [
+      "Numbness in hands",
+      "Weakness",
+      "Low energy",
+      "Memory difficulty"
+    ],
+    "description": "Low B12 can cause neurological and blood-related problems.",
+    "when_to_seek_help": "Consult a doctor for vitamin level testing.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "physical_eye_strain",
+    "category": "physical_health",
+    "name": "Digital eye strain",
+    "symptoms_examples": [
+      "Dry eyes",
+      "Blurred vision",
+      "Eye fatigue",
+      "Headache after screen use"
+    ],
+    "description": "Occurs due to prolonged screen time or poor lighting.",
+    "when_to_seek_help": "See an eye specialist if symptoms persist more than a week.",
+    "recommended_professional": "eye_specialist",
+    "severity_level": "mild"
+  },
+  {
+    "id": "physical_gastritis",
+    "category": "physical_health",
+    "name": "Gastritis",
+    "symptoms_examples": [
+      "Upper stomach burning",
+      "Nausea",
+      "Bloating",
+      "Loss of appetite"
+    ],
+    "description": "Stomach lining irritation caused by infection, spicy food, or stress.",
+    "when_to_seek_help": "See a doctor if symptoms last more than a week.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "physical_hormonal_imbalance",
+    "category": "physical_health",
+    "name": "Hormonal imbalance (non-thyroid)",
+    "symptoms_examples": [
+      "Mood swings",
+      "Unusual fatigue",
+      "Acne or skin changes",
+      "Irregular sleep"
+    ],
+    "description": "Body hormones may fluctuate due to stress, diet, or medical conditions.",
+    "when_to_seek_help": "Consult a doctor if symptoms affect daily life.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "lifestyle_low_water_intake",
+    "category": "lifestyle",
+    "name": "Low water intake",
+    "symptoms_examples": [
+      "Dry lips",
+      "Low energy",
+      "Less frequent urination",
+      "Mild dizziness"
+    ],
+    "description": "Not drinking enough water may cause weakness and headaches.",
+    "when_to_seek_help": "Seek medical help if dehydration symptoms worsen.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "lifestyle_unhealthy_sleep_cycle",
+    "category": "lifestyle",
+    "name": "Irregular sleep cycle",
+    "symptoms_examples": [
+      "Difficulty waking up",
+      "Daytime sleepiness",
+      "Poor memory",
+      "Mood irritation"
+    ],
+    "description": "Poor sleep patterns affect both mental and physical health.",
+    "when_to_seek_help": "See a doctor if sleep issues persist for weeks.",
+    "recommended_professional": "doctor_or_counselor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "mental_adjustment_disorder",
+    "category": "mental_health",
+    "name": "Adjustment difficulties",
+    "symptoms_examples": [
+      "Trouble adapting to changes",
+      "Stress after a major life event",
+      "Feeling overwhelmed",
+      "Irritability"
+    ],
+    "description": "Difficulty coping with recent life changes or stressful events.",
+    "when_to_seek_help": "Seek a counselor if symptoms last more than a month.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "mental_emotional_numbness",
+    "category": "mental_health",
+    "name": "Emotional numbness",
+    "symptoms_examples": [
+      "Feeling disconnected",
+      "Lack of emotional response",
+      "Difficulty enjoying activities",
+      "Feeling distant from others"
+    ],
+    "description": "Emotional shutdown often linked to stress or trauma.",
+    "when_to_seek_help": "If numbness persists for weeks, consult a psychologist.",
+    "recommended_professional": "psychologist",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "mental_irritability",
+    "category": "mental_health",
+    "name": "Chronic irritability",
+    "symptoms_examples": [
+      "Anger over small issues",
+      "Low frustration tolerance",
+      "Constant tension",
+      "Moodiness"
+    ],
+    "description": "Persistent irritability may indicate stress or emotional strain.",
+    "when_to_seek_help": "Seek a counselor if irritability affects relationships.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild_to_moderate"
+  },
+  {
+    "id": "mental_motivation_loss",
+    "category": "mental_health",
+    "name": "Loss of motivation",
+    "symptoms_examples": [
+      "Difficulty starting tasks",
+      "Feeling unproductive",
+      "Loss of ambition",
+      "Constant fatigue"
+    ],
+    "description": "Motivation loss may arise from stress or emotional exhaustion.",
+    "when_to_seek_help": "Talk to a counselor if it lasts more than two weeks.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild"
+  },
+  {
+    "id": "mental_racing_thoughts",
+    "category": "mental_health",
+    "name": "Racing thoughts",
+    "symptoms_examples": [
+      "Mind running fast",
+      "Difficulty stopping thoughts",
+      "Interrupted sleep",
+      "Distractibility"
+    ],
+    "description": "Persistent racing thoughts may relate to anxiety or stress.",
+    "when_to_seek_help": "Seek a psychologist if thoughts disrupt daily life.",
+    "recommended_professional": "psychologist",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "mental_empathy_fatigue",
+    "category": "mental_health",
+    "name": "Empathy fatigue",
+    "symptoms_examples": [
+      "Feeling emotionally drained",
+      "Reduced compassion",
+      "Emotional overload",
+      "Avoiding emotional conversations"
+    ],
+    "description": "Emotional exhaustion from supporting others frequently.",
+    "when_to_seek_help": "Talk to a counselor if emotional fatigue affects your mood.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "mental_overthinking",
+    "category": "mental_health",
+    "name": "Chronic overthinking",
+    "symptoms_examples": [
+      "Replaying conversations",
+      "Overanalyzing choices",
+      "Feeling mentally tired",
+      "Difficulty relaxing"
+    ],
+    "description": "Excessive thinking about minor issues can increase stress.",
+    "when_to_seek_help": "Seek a psychologist if overthinking becomes constant.",
+    "recommended_professional": "psychologist",
+    "severity_level": "mild_to_moderate"
+  },
+
+  {
+    "id": "mental_impulse_control_issue",
+    "category": "mental_health",
+    "name": "Impulse control difficulty",
+    "symptoms_examples": [
+      "Acting without thinking",
+      "Difficulty controlling behaviors",
+      "Risk-taking",
+      "Frustration after decisions"
+    ],
+    "description": "Issues with delaying impulses may indicate emotional or behavioral imbalance.",
+    "when_to_seek_help": "Seek a psychologist if impulses cause problems.",
+    "recommended_professional": "psychologist",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "mental_sensory_overload",
+    "category": "mental_health",
+    "name": "Sensory overload",
+    "symptoms_examples": [
+      "Feeling overwhelmed by noise",
+      "Difficulty focusing in crowded spaces",
+      "Light sensitivity",
+      "Irritability in busy environments"
+    ],
+    "description": "Over-sensitivity to sensory input may relate to anxiety or neurodivergence.",
+    "when_to_seek_help": "Seek an evaluation if sensory overload is frequent.",
+    "recommended_professional": "psychologist",
+    "severity_level": "mild_to_moderate"
+  },
+
+  {
+    "id": "mental_memory_lapses",
+    "category": "mental_health",
+    "name": "Temporary memory lapses",
+    "symptoms_examples": [
+      "Forgetting recent events",
+      "Losing train of thought",
+      "Difficulty recalling details",
+      "Mental fog"
+    ],
+    "description": "Memory issues may be stress-related or due to fatigue.",
+    "when_to_seek_help": "See a psychologist or doctor if memory lapses worsen.",
+    "recommended_professional": "doctor_or_psychologist",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_muscle_cramps",
+    "category": "physical_health",
+    "name": "Muscle cramps",
+    "symptoms_examples": [
+      "Sudden muscle tightening",
+      "Painful spasms",
+      "Stiffness",
+      "Temporary immobility"
+    ],
+    "description": "Muscle cramps may occur from dehydration or mineral imbalance.",
+    "when_to_seek_help": "See a doctor if cramps occur frequently.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "physical_sciatica",
+    "category": "physical_health",
+    "name": "Sciatica nerve pain",
+    "symptoms_examples": [
+      "Lower back pain radiating down the leg",
+      "Numbness",
+      "Sharp pain while sitting",
+      "Leg tingling"
+    ],
+    "description": "Irritation of the sciatic nerve causing radiating pain.",
+    "when_to_seek_help": "Consult a doctor if pain persists more than a week.",
+    "recommended_professional": "doctor_or_physiotherapist",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_dizziness",
+    "category": "physical_health",
+    "name": "Dizziness or lightheadedness",
+    "symptoms_examples": [
+      "Feeling faint",
+      "Unsteady balance",
+      "Blurred vision",
+      "Weakness"
+    ],
+    "description": "Dizziness may be caused by dehydration, low blood pressure, or inner ear issues.",
+    "when_to_seek_help": "See a doctor if dizziness is frequent or severe.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_lower_respiratory_infection",
+    "category": "physical_health",
+    "name": "Lower respiratory infection",
+    "symptoms_examples": [
+      "Chest congestion",
+      "Cough with mucus",
+      "Shortness of breath",
+      "Fever"
+    ],
+    "description": "Infection affecting lower airways, such as bronchitis.",
+    "when_to_seek_help": "Seek a doctor if breathing difficulty increases.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_viral_rash",
+    "category": "physical_health",
+    "name": "Viral skin rash",
+    "symptoms_examples": [
+      "Red spots",
+      "Mild fever",
+      "Itchiness",
+      "Skin irritation"
+    ],
+    "description": "Certain viral infections may cause skin rashes.",
+    "when_to_seek_help": "See a doctor if rash spreads rapidly.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+
+  {
+    "id": "physical_throat_infection",
+    "category": "physical_health",
+    "name": "Throat infection",
+    "symptoms_examples": [
+      "Sore throat",
+      "Swollen tonsils",
+      "Pain when swallowing",
+      "Fever"
+    ],
+    "description": "Throat infection may be viral or bacterial.",
+    "when_to_seek_help": "Seek medical advice if throat pain lasts over 3 days.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+
+  {
+    "id": "physical_mouth_ulcer",
+    "category": "physical_health",
+    "name": "Mouth ulcer",
+    "symptoms_examples": [
+      "Small painful sores",
+      "Difficulty eating",
+      "Burning sensation",
+      "Irritation"
+    ],
+    "description": "Small sores inside the mouth caused by stress or deficiency.",
+    "when_to_seek_help": "See a doctor if ulcers persist beyond 2 weeks.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "physical_eye_infection",
+    "category": "physical_health",
+    "name": "Eye infection",
+    "symptoms_examples": [
+      "Redness",
+      "Itchy eyes",
+      "Watery discharge",
+      "Light sensitivity"
+    ],
+    "description": "Eye infections may be viral or bacterial.",
+    "when_to_seek_help": "Seek an eye specialist if symptoms worsen.",
+    "recommended_professional": "eye_specialist",
+    "severity_level": "mild_to_moderate"
+  },
+
+  {
+    "id": "physical_skin_fungal_infection",
+    "category": "physical_health",
+    "name": "Fungal skin infection",
+    "symptoms_examples": [
+      "Circular rash",
+      "Itchy skin",
+      "Scaly patches",
+      "Discoloration"
+    ],
+    "description": "Fungal infections commonly affect moist skin areas.",
+    "when_to_seek_help": "See a doctor if infection spreads quickly.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "physical_face_swelling",
+    "category": "physical_health",
+    "name": "Facial swelling (non-allergic)",
+    "symptoms_examples": [
+      "Puffy face",
+      "Localized swelling",
+      "Discomfort",
+      "Warm skin"
+    ],
+    "description": "Facial swelling may occur due to infection or inflammation.",
+    "when_to_seek_help": "Seek medical care if swelling worsens.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_varicose_veins",
+    "category": "physical_health",
+    "name": "Varicose veins",
+    "symptoms_examples": [
+      "Swollen veins",
+      "Leg heaviness",
+      "Mild pain",
+      "Visible blue veins"
+    ],
+    "description": "Enlarged veins often caused by poor circulation.",
+    "when_to_seek_help": "See a doctor if pain increases.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "physical_liver_inflammation",
+    "category": "physical_health",
+    "name": "Possible liver inflammation",
+    "symptoms_examples": [
+      "Right upper abdominal pain",
+      "Fatigue",
+      "Nausea",
+      "Dark urine"
+    ],
+    "description": "Liver inflammation may occur due to infection or lifestyle.",
+    "when_to_seek_help": "Consult a doctor for liver function tests.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_blood_sugar_low",
+    "category": "physical_health",
+    "name": "Low blood sugar (hypoglycemia)",
+    "symptoms_examples": [
+      "Shakiness",
+      "Sweating",
+      "Hunger",
+      "Weakness"
+    ],
+    "description": "Low glucose levels may cause sudden weakness.",
+    "when_to_seek_help": "Seek a doctor if episodes repeat frequently.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_deep_wound",
+    "category": "physical_health",
+    "name": "Deep wound or cut",
+    "symptoms_examples": [
+      "Bleeding",
+      "Swelling",
+      "Pain",
+      "Visible tissue exposure"
+    ],
+    "description": "Deep cuts need proper cleaning and possibly stitches.",
+    "when_to_seek_help": "Seek immediate medical care for deep wounds.",
+    "recommended_professional": "doctor",
+    "severity_level": "high"
+  },
+
+  {
+    "id": "physical_foot_swelling",
+    "category": "physical_health",
+    "name": "Foot or ankle swelling",
+    "symptoms_examples": [
+      "Puffy feet",
+      "Pain while walking",
+      "Stiffness",
+      "Warmth"
+    ],
+    "description": "Foot swelling may be caused by strain, injury, or circulation issues.",
+    "when_to_seek_help": "See a doctor if swelling persists for more than 48 hours.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+
+  {
+    "id": "physical_migratory_pain",
+    "category": "physical_health",
+    "name": "Migrating body pain",
+    "symptoms_examples": [
+      "Pain that changes location",
+      "Random aches",
+      "Mild discomfort",
+      "Stiffness"
+    ],
+    "description": "Pain that moves around may relate to stress, posture, or inflammation.",
+    "when_to_seek_help": "Seek medical help if pain increases over time.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "physical_pelvic_pain",
+    "category": "physical_health",
+    "name": "Pelvic discomfort",
+    "symptoms_examples": [
+      "Lower abdominal pain",
+      "Pressure sensation",
+      "Pain during movement",
+      "Digestive discomfort"
+    ],
+    "description": "Pelvic pain may indicate infection, digestive issues, or muscular strain.",
+    "when_to_seek_help": "See a doctor if pain persists.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_hot_flashes",
+    "category": "physical_health",
+    "name": "Hot flashes",
+    "symptoms_examples": [
+      "Sudden warmth",
+      "Sweating",
+      "Flushed skin",
+      "Rapid heartbeat"
+    ],
+    "description": "Sudden heat episodes may relate to hormonal fluctuations or stress.",
+    "when_to_seek_help": "See a doctor if hot flashes are frequent.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "physical_hand_tremors",
+    "category": "physical_health",
+    "name": "Minor hand tremors",
+    "symptoms_examples": [
+      "Shaking hands",
+      "Difficulty writing",
+      "Trembling when stressed",
+      "Weakness"
+    ],
+    "description": "Hand tremors may be caused by fatigue, stress, or nutrient deficiency.",
+    "when_to_seek_help": "Seek a doctor if tremors worsen.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild_to_moderate"
+  },
+
+  {
+    "id": "physical_neck_stiffness",
+    "category": "physical_health",
+    "name": "Neck stiffness",
+    "symptoms_examples": [
+      "Difficulty turning head",
+      "Muscle tightness",
+      "Shoulder pain",
+      "Headache"
+    ],
+    "description": "Stiffness may occur due to sleeping position or muscle tension.",
+    "when_to_seek_help": "See a doctor if stiffness lasts over 3 days.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "physical_nerve_pain",
+    "category": "physical_health",
+    "name": "Peripheral nerve pain",
+    "symptoms_examples": [
+      "Sharp electric-like pain",
+      "Numbness",
+      "Tingling",
+      "Burning sensation"
+    ],
+    "description": "Nerve pain may result from compression, injury, or vitamin deficiency.",
+    "when_to_seek_help": "Seek a doctor if nerve pain increases.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_high_cholesterol_signs",
+    "category": "physical_health",
+    "name": "Possible high cholesterol signs",
+    "symptoms_examples": [
+      "Fatigue",
+      "Shortness of breath",
+      "Chest tightness",
+      "Slow recovery after exercise"
+    ],
+    "description": "High cholesterol may not show symptoms but influences heart health.",
+    "when_to_seek_help": "See a doctor for lipid tests if suspected.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_feet_numbness",
+    "category": "physical_health",
+    "name": "Numbness in feet",
+    "symptoms_examples": [
+      "Pins and needles",
+      "Weakness",
+      "Reduced sensation",
+      "Cold feet"
+    ],
+    "description": "Numbness may indicate circulation issues or nerve compression.",
+    "when_to_seek_help": "Seek a doctor if numbness repeats frequently.",
+    "recommended_professional": "doctor",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "physical_tooth_infection",
+    "category": "physical_health",
+    "name": "Tooth infection",
+    "symptoms_examples": [
+      "Throbbing tooth pain",
+      "Jaw swelling",
+      "Bad breath",
+      "Fever"
+    ],
+    "description": "Bacterial infection inside the tooth causes pain and swelling.",
+    "when_to_seek_help": "Seek emergency dental care.",
+    "recommended_professional": "dentist",
+    "severity_level": "high"
+  },
+
+  {
+    "id": "physical_joint_locking",
+    "category": "physical_health",
+    "name": "Joint locking",
+    "symptoms_examples": [
+      "Joint stuck temporarily",
+      "Pain with movement",
+      "Cracking sound",
+      "Swelling"
+    ],
+    "description": "Joint locking may indicate cartilage or ligament issues.",
+    "when_to_seek_help": "See a doctor or physiotherapist if frequent.",
+    "recommended_professional": "doctor_or_physiotherapist",
+    "severity_level": "moderate"
+  },
+
+  {
+    "id": "lifestyle_unbalanced_work_life",
+    "category": "lifestyle",
+    "name": "Poor work–life balance",
+    "symptoms_examples": [
+      "Constant tiredness",
+      "No personal time",
+      "Overworking",
+      "Reduced enjoyment"
+    ],
+    "description": "Imbalance between work and rest increases stress.",
+    "when_to_seek_help": "See a counselor if burnout begins.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "lifestyle_irregular_meals",
+    "category": "lifestyle",
+    "name": "Irregular eating schedule",
+    "symptoms_examples": [
+      "Skipping meals",
+      "Low energy",
+      "Digestive discomfort",
+      "Headache"
+    ],
+    "description": "Inconsistent meals can disrupt digestion and energy levels.",
+    "when_to_seek_help": "See a doctor if symptoms persist.",
+    "recommended_professional": "nutritionist",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "lifestyle_over_caffeine_intake",
+    "category": "lifestyle",
+    "name": "High caffeine consumption",
+    "symptoms_examples": [
+      "Restlessness",
+      "Trembling",
+      "Insomnia",
+      "Fast heartbeat"
+    ],
+    "description": "Excessive caffeine may cause anxiety and sleep issues.",
+    "when_to_seek_help": "Consult a doctor if symptoms persist after reducing caffeine.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "lifestyle_unhygienic_sleeping_conditions",
+    "category": "lifestyle",
+    "name": "Poor sleeping environment",
+    "symptoms_examples": [
+      "Restless nights",
+      "Difficulty falling asleep",
+      "Feeling unrefreshed",
+      "Allergy-like symptoms"
+    ],
+    "description": "Unclean or uncomfortable sleeping conditions lead to poor rest.",
+    "when_to_seek_help": "Seek help if sleep issues continue.",
+    "recommended_professional": "counselor_or_doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "lifestyle_excessive_screen_time",
+    "category": "lifestyle",
+    "name": "Excessive screen time",
+    "symptoms_examples": [
+      "Eye strain",
+      "Neck pain",
+      "Poor sleep",
+      "Lack of focus"
+    ],
+    "description": "Long digital exposure impacts physical and mental health.",
+    "when_to_seek_help": "Consult a doctor if symptoms worsen.",
+    "recommended_professional": "doctor",
+    "severity_level": "mild"
+  },
+
+  {
+    "id": "lifestyle_erratic_routine",
+    "category": "lifestyle",
+    "name": "Chaotic daily routine",
+    "symptoms_examples": [
+      "Poor time management",
+      "Stress",
+      "Forgetfulness",
+      "Irregular productivity"
+    ],
+    "description": "Unstructured routines affect emotional stability.",
+    "when_to_seek_help": "See a counselor if daily functioning is affected.",
+    "recommended_professional": "counselor",
+    "severity_level": "mild"
+  }
+]
